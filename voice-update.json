@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "0.1.0-voicepill2",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.0-voicepill2/dictate-voice-0.1.0-voicepill2-arm64.apk",
+  "sha256": "c9fa69b57ec09494e9107ca613874861b5b383ad6a51aec3f275f09130da8b7f",
+  "minSdk": 26,
+  "releaseNotes": "Auto-correct after transcription (on by default): a quick cleanup pass right after each dictation, with your custom dictionary, falling back to the text as heard. Custom dictionary screen (words and heard -> written pairs) feeding transcription, auto-correct and the three pill rewrite buttons. Self-update copied from Righetta: Home > App updates.",
+  "mandatory": false
+}
