@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0-arianne1",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.0-arianne1/arianne-0.1.0-arm64.apk",
-  "sha256": "8f830e16f3cd5c860ee2839acb36cf3bd639277f80943956e98935c66dc0aa69",
+  "versionCode": 2,
+  "versionName": "0.1.1-arianne2",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.1-arianne2/arianne-0.1.1-arm64.apk",
+  "sha256": "48cdf0a2f90a4718326a6c1c1a158aa654a4a719d7830b764dfb81f86ad4428a",
   "minSdk": 26,
-  "releaseNotes": "Arianne v0.1.0 (C03 Valentino Crimson): 11 selectable pill themes, dictation history, app-aware tone, customizable pill actions, voice snippets, dictionary import/export, 3-step onboarding, and in-app auto-update.",
+  "releaseNotes": "Arianne 0.1.1-arianne2: SUPER recording effects (pulsing radial halo, 3 concentric voice ripples, 11-bar fluid reactive waveform, live timer, shimmer sweep, completion flash) across all 11 themes.",
   "mandatory": false
 }
