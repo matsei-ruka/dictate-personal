@@ -1,9 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4-arianne5",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.4-arianne5/arianne-0.1.4-arm64.apk",
-  "sha256": "730c2daae30db56c79fb99086d3c1d9ea184e62f607ff8159efc0785427dea6b",
+  "versionCode": 6,
+  "versionName": "0.1.5-arianne6",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.5-arianne6/arianne-0.1.5-arm64.apk",
+  "sha256": "ee931d0eaa3dc76ae58870777e063b7c66e6772a424f79fe0d62710b61c03e01",
   "minSdk": 26,
   "releaseNotes": "Arianne 0.1.4-arianne5: unified app theme matching all 11 pill themes, cleaned Home/menus/search, pill menu header without theme subtitle, and full Dictate brand cleanup.",
-  "mandatory": false
+  "mandatory": false,
+  "notes": "On-demand screen context reading, one-tap Draft Reply, screen-aware Live Prompt, and privacy guards."
 }
