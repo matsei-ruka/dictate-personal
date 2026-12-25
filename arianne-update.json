@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3-arianne4",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.3-arianne4/arianne-0.1.3-arm64.apk",
-  "sha256": "80ee7ce6f5b4b4adcfccd3e51f51f1cc2a2afb563330ddb97b14edffbbb5bf7d",
+  "versionCode": 5,
+  "versionName": "0.1.4-arianne5",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.4-arianne5/arianne-0.1.4-arm64.apk",
+  "sha256": "730c2daae30db56c79fb99086d3c1d9ea184e62f607ff8159efc0785427dea6b",
   "minSdk": 26,
   "releaseNotes": "Arianne 0.1.3-arianne4: the pill's long-press menu is redesigned in the active Arianne theme, with a medallion header and a dedicated icon for every entry. Menu entries and actions are unchanged.",
   "mandatory": false
