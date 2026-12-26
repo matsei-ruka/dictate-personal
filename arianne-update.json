@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5-arianne6",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.5-arianne6/arianne-0.1.5-arm64.apk",
-  "sha256": "ee931d0eaa3dc76ae58870777e063b7c66e6772a424f79fe0d62710b61c03e01",
+  "versionCode": 7,
+  "versionName": "0.1.6-arianne7",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.6-arianne7/arianne-0.1.6-arm64.apk",
+  "sha256": "13a35ce988778789e78e0c24a241f1885389372cbfd275528220b3f3a6664667",
   "minSdk": 26,
-  "releaseNotes": "Arianne 0.1.5-arianne6: on-demand screen context reading, one-tap Draft Reply in the pill menu, screen-aware Live Prompt, and privacy guards for passwords & sensitive apps.",
+  "releaseNotes": "Arianne 0.1.6-arianne7: the voice keyboard is redesigned in the active pill theme, with all long-press menu actions (Live prompt, Draft reply and saved prompts) one tap away, the theme medallion as microphone, and a Keyboard button to return to your normal keyboard in one tap.",
   "mandatory": false
 }
