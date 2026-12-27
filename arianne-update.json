@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6-arianne7",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.6-arianne7/arianne-0.1.6-arm64.apk",
-  "sha256": "13a35ce988778789e78e0c24a241f1885389372cbfd275528220b3f3a6664667",
+  "versionCode": 8,
+  "versionName": "0.1.7-arianne8",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.7-arianne8/arianne-0.1.7-arm64.apk",
+  "sha256": "0887793c81c569f12644e880f8832a69b1d84895a40c2aa102a63eea8ad9c7ea",
   "minSdk": 26,
-  "releaseNotes": "Arianne 0.1.6-arianne7: the voice keyboard is redesigned in the active pill theme, with all long-press menu actions (Live prompt, Draft reply and saved prompts) one tap away, the theme medallion as microphone, and a Keyboard button to return to your normal keyboard in one tap.",
+  "releaseNotes": "Arianne 0.1.7-arianne8: share voice messages from WhatsApp, Telegram, Signal and other apps to Arianne. The full transcript appears in a themed chat bubble, with a reply draft underneath that is written automatically or steered by a saved prompt or your own instruction, ready to copy or share.",
   "mandatory": false
 }
