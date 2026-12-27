@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7-arianne8",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.7-arianne8/arianne-0.1.7-arm64.apk",
-  "sha256": "0887793c81c569f12644e880f8832a69b1d84895a40c2aa102a63eea8ad9c7ea",
+  "versionCode": 9,
+  "versionName": "0.1.8-arianne9",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.8-arianne9/arianne-0.1.8-arm64.apk",
+  "sha256": "b8032944329bafa0eeeedca41bde0ec4ead998fdd4cf1bba10d6938a8367de56",
   "minSdk": 26,
-  "releaseNotes": "Arianne 0.1.7-arianne8: share voice messages from WhatsApp, Telegram, Signal and other apps to Arianne. The full transcript appears in a themed chat bubble, with a reply draft underneath that is written automatically or steered by a saved prompt or your own instruction, ready to copy or share.",
+  "releaseNotes": "Arianne 0.1.8-arianne9: shared voice notes are now translated automatically into your default language when they are in another language, shown under the original transcript with Copy translation. During playback the transcript highlights each word as it is spoken (karaoke), and tapping a word jumps to it.",
   "mandatory": false
 }
