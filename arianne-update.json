@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.8-arianne9",
-  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.8-arianne9/arianne-0.1.8-arm64.apk",
-  "sha256": "b8032944329bafa0eeeedca41bde0ec4ead998fdd4cf1bba10d6938a8367de56",
+  "versionCode": 10,
+  "versionName": "0.1.9-arianne10",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.9-arianne10/arianne-0.1.9-arm64.apk",
+  "sha256": "f0e94f16f0e86cdedd832ee516e0608b8588e0b81e58e22af2775613ec0a56ae",
   "minSdk": 26,
-  "releaseNotes": "Arianne 0.1.8-arianne9: shared voice notes are now translated automatically into your default language when they are in another language, shown under the original transcript with Copy translation. During playback the transcript highlights each word as it is spoken (karaoke), and tapping a word jumps to it.",
+  "releaseNotes": "Arianne 0.1.9-arianne10: the voice keyboard is about 30% shorter, with a smaller centre medallion, slimmer action chips and a more compact bottom bar, so much more of the app behind it stays visible.",
   "mandatory": false
 }
