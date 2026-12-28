@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0-ariannelite1",
+  "apkUrl": "https://github.com/matsei-ruka/dictate-personal/releases/download/v0.1.0-ariannelite1/arianne-lite-0.1.0-arm64.apk",
+  "sha256": "1e8652553257d785faa05428a731e3665e58ae731be2b51ad33a2c1952090c56",
+  "minSdk": 26,
+  "releaseNotes": "Arianne Lite 0.1.0-ariannelite1: the publishable keyboard-first edition of Arianne, without the floating pill or accessibility service. Voice keyboard with all 11 themes, Live prompt and saved prompts, one-tap return to your normal keyboard, and shared voice notes with transcript, translation, karaoke playback and reply draft.",
+  "mandatory": false
+}
